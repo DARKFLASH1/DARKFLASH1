@@ -1,6 +1,6 @@
 <!-- Typing SVG : https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Bienvenue+sur+mon+profil+GitHub;Java+%7C+TypeScript+%7C+DevOps;Gestion+de+biblioth%C3%A8que+%7C+Projets+web" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Bienvenue+sur+mon+profil+GitHub;Java+%7C+PHP+%7C+HTML+%7C+TypeScript+%7C+DevOps;ESAF+%7C+VTECH+%7C+BIBESTA+%7C+AFRO_LAND" alt="Texte animé" />
 </p>
 
 <h1 align="center">Salut 👋, je suis DARKFLASH1</h1>
@@ -14,17 +14,19 @@
 
 ## À propos
 
-- 🌱 J'apprends le DevOps, Docker, CI/CD, Kubernetes et le monitoring.
-- 🏗️ Je développe des applications de gestion de bibliothèques en Java.
-- 🌍 Je réalise également des projets web en HTML et TypeScript.
-- 💬 Mes dépôts publics sont ouverts aux contributions et aux retours.
+- 🌱 J'apprends le DevOps, Docker, CI/CD, Terraform, Kubernetes et le monitoring.
+- 🏗️ Je développe des applications de gestion en Java et PHP.
+- 🌍 Je réalise également des sites web en HTML, CSS, JavaScript et TypeScript.
+- 💬 Mes projets reflètent mon parcours de formation et mes expérimentations.
 
 ## Technologies
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
@@ -34,7 +36,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## Projets
+## Projets publics
 
 <p align="center">
   <a href="https://github.com/DARKFLASH1/BIBESTA">
@@ -49,10 +51,18 @@
   <a href="https://github.com/DARKFLASH1/devops-journey">
     <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=devops-journey&theme=tokyonight&hide_border=true" alt="devops-journey" />
   </a>
-  <a href="https://github.com/DARKFLASH1/BIBKTZ">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=BIBKTZ&theme=tokyonight&hide_border=true" alt="BIBKTZ" />
-  </a>
 </p>
+
+## Autres projets
+
+| Projet | Technologie | Description |
+|---|---|---|
+| [ESAF](https://github.com/DARKFLASH1/ESAF) | Java | Application de gestion de la vente de produits |
+| [VTECH](https://github.com/DARKFLASH1/VTECH) | HTML | Veille et information technologique et territoriale |
+| [Portfolio](https://github.com/DARKFLASH1/portfolio) | HTML | Présentation du développeur |
+| [GestionTicket](https://github.com/DARKFLASH1/GestionTicket) | Java | Gestion de distribution de tickets selon les services |
+
+> ESAF, VTECH, Portfolio et GestionTicket sont actuellement privés. Ils peuvent être rendus visibles publiquement depuis `GitHub → Settings → General → Danger Zone → Change repository visibility`.
 
 ## Statistiques GitHub
 
