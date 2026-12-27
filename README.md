@@ -40,16 +40,16 @@
 
 <p align="center">
   <a href="https://github.com/DARKFLASH1/BIBESTA">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=BIBESTA&theme=tokyonight&hide_border=true" alt="BIBESTA" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=BIBESTA&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="BIBESTA" />
   </a>
   <a href="https://github.com/DARKFLASH1/AFRO_LAND">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=AFRO_LAND&theme=tokyonight&hide_border=true" alt="AFRO_LAND" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=AFRO_LAND&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="AFRO_LAND" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/DARKFLASH1/devops-journey">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=devops-journey&theme=tokyonight&hide_border=true" alt="devops-journey" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=devops-journey&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="devops-journey" />
   </a>
 </p>
 
@@ -67,8 +67,8 @@
 ## Statistiques GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DARKFLASH1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&locale=fr" alt="Statistiques GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DARKFLASH1&layout=compact&theme=tokyonight&hide_border=true&locale=fr&langs_count=8" alt="Langages les plus utilisés" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DARKFLASH1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=fr&cache_seconds=21600" alt="Statistiques GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DARKFLASH1&layout=compact&theme=tokyonight&hide_border=true&locale=fr&langs_count=8&cache_seconds=21600" alt="Langages les plus utilisés" />
 </p>
 
 <p align="center">
@@ -76,5 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DARKFLASH1&theme=tokyo-night&hide_border=true" alt="Graphique d'activité GitHub" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DARKFLASH1&theme=tokyo-night&hide_border=true&days=30" alt="Graphique d'activité GitHub sur les 30 derniers jours" />
 </p>
+
+> Les cartes de statistiques peuvent mettre jusqu'à 6 heures à se rafraîchir. Le graphique d'activité représente les 30 derniers jours et se met à jour selon les contributions GitHub visibles publiquement.
