@@ -36,33 +36,49 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-## Projets publics
+## Projets mis en avant
 
-<p align="center">
-  <a href="https://github.com/DARKFLASH1/BIBESTA">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=BIBESTA&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="BIBESTA" />
-  </a>
-  <a href="https://github.com/DARKFLASH1/AFRO_LAND">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=AFRO_LAND&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="AFRO_LAND" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/ESAF">ESAF</a> · 🔒 Privé</h3>
+      <p>Application Java de gestion de la vente de produits.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/VTECH">VTECH</a> · 🔒 Privé</h3>
+      <p>Application de veille et d'information technologique et territoriale.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/BIBESTA">BIBESTA</a></h3>
+      <p>Logiciel Java de gestion de bibliothèques.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/AFRO_LAND">AFRO_LAND</a></h3>
+      <p>Projet TypeScript autour des pays africains.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/portfolio">Portfolio</a> · 🔒 Privé</h3>
+      <p>Site de présentation du développeur.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/GestionTicket">GestionTicket</a> · 🔒 Privé</h3>
+      <p>Application Java de distribution de tickets selon les services.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/DARKFLASH1/devops-journey">DevOps Journey</a></h3>
+      <p>Parcours pratique autour de Git, Docker, CI/CD, Terraform, Kubernetes et du monitoring.</p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
-<p align="center">
-  <a href="https://github.com/DARKFLASH1/devops-journey">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/pin/?username=DARKFLASH1&repo=devops-journey&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="devops-journey" />
-  </a>
-</p>
-
-## Autres projets
-
-| Projet | Technologie | Description |
-|---|---|---|
-| [ESAF](https://github.com/DARKFLASH1/ESAF) | Java | Application de gestion de la vente de produits |
-| [VTECH](https://github.com/DARKFLASH1/VTECH) | HTML | Veille et information technologique et territoriale |
-| [Portfolio](https://github.com/DARKFLASH1/portfolio) | HTML | Présentation du développeur |
-| [GestionTicket](https://github.com/DARKFLASH1/GestionTicket) | Java | Gestion de distribution de tickets selon les services |
-
-> ESAF, VTECH, Portfolio et GestionTicket sont actuellement privés. Ils peuvent être rendus visibles publiquement depuis `GitHub → Settings → General → Danger Zone → Change repository visibility`.
+> Les dépôts marqués 🔒 sont privés : seuls vous et les collaborateurs autorisés pouvez en consulter le code.
 
 ## Statistiques GitHub
 
