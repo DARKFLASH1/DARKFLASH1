@@ -1,6 +1,6 @@
 <!-- Typing SVG : https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Bienvenue+sur+mon+profil+GitHub;Java+%7C+PHP+%7C+HTML+%7C+TypeScript+%7C+DevOps;ESAF+%7C+VTECH+%7C+BIBESTA+%7C+AFRO_LAND" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Bienvenue+sur+mon+profil+avec+darkflash1+vos+solutions+tech+sur+mesure+et+pour+tout+vos+besoins" alt="Texte animé" />
 </p>
 
 <h1 align="center">Salut 👋, je suis DARKFLASH1</h1>
@@ -34,7 +34,21 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+
 </p>
+
+## Compétences
+
+![Java](https://skillicons.dev/icons?java&style=flat&size=96)
+![Angular](https://skillicons.dev/icons?angular&style=flat&size=96)
+![Docker](https://skillicons.dev/icons?docker&style=flat&size=96)
+![Kubernetes](https://skillicons.dev/icons?kubernetes&style=flat&size=96)
+![Git](https://skillicons.dev/icons?git&style=flat&size=96)
+![Jest](https://skillicons.dev/icons?jest&style=flat&size=96)
+![Pytest](https://skillicons.dev/icons?pytest&style=flat&size=96)
+![GitHub Actions](https://skillicons.dev/icons?github-actions&style=flat&size=96)
+
+**Outils & Méthodologies** : Harness engineering, IA agentique, Ingénierie de prompts.
 
 ## Projets mis en avant
 
