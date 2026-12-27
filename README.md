@@ -1,6 +1,6 @@
 <!-- Typing SVG : https://github.com/DenverCoder1/readme-typing-svg -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Bienvenue+sur+mon+profil+avec+darkflash1+vos+solutions+tech+sur+mesure+et+pour+tout+vos+besoins" alt="Texte animé" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=1100&height=80&lines=Bienvenue+sur+mon+profil+%3A+DARKFLASH1;Solutions+techniques+sur+mesure;Pour+tous+vos+besoins" alt="Texte animé" />
 </p>
 
 <h1 align="center">Salut 👋, je suis DARKFLASH1</h1>
@@ -19,34 +19,11 @@
 - 🌍 Je réalise également des sites web en HTML, CSS, JavaScript et TypeScript.
 - 💬 Mes projets reflètent mon parcours de formation et mes expérimentations.
 
-## Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-
-</p>
-
 ## Compétences
 
-![Java](https://skillicons.dev/icons?java&style=flat&size=96)
-![Angular](https://skillicons.dev/icons?angular&style=flat&size=96)
-![Docker](https://skillicons.dev/icons?docker&style=flat&size=96)
-![Kubernetes](https://skillicons.dev/icons?kubernetes&style=flat&size=96)
-![Git](https://skillicons.dev/icons?git&style=flat&size=96)
-![Jest](https://skillicons.dev/icons?jest&style=flat&size=96)
-![Pytest](https://skillicons.dev/icons?pytest&style=flat&size=96)
-![GitHub Actions](https://skillicons.dev/icons?github-actions&style=flat&size=96)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,php,html,css,js,ts,angular,docker,kubernetes,git,githubactions,jest,pytest,terraform,linux&theme=dark&perline=8" alt="Java, PHP, HTML, CSS, JavaScript, TypeScript, Angular, Docker, Kubernetes, Git, GitHub Actions, Jest, Pytest, Terraform et Linux" />
+</p>
 
 **Outils & Méthodologies** : Harness engineering, IA agentique, Ingénierie de prompts.
 
